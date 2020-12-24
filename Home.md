@@ -3,3 +3,4 @@ Welcome to the baiganio.github.io wiki!
 https://www.c-sharpcorner.com/article/deploy-an-angular-89-application-using-github-actions/
 
 [how-to-secure-angular-environment-variables-for-use-in-github-actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
+[How to version number angular applications](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
