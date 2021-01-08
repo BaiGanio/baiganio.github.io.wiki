@@ -10,3 +10,6 @@ Reuse this command in `package.json`
 [How to version number angular applications](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
 ---
 https://help.zenhub.com/support/solutions/articles/43000031151-when-to-use-checklists-issues-and-epics
+
+
+https://www.carloscaballero.io/understanding-mvc-services-for-frontend-angular/
