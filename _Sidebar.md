@@ -6,7 +6,7 @@
   - _[Node.js](https://nodejs.org)_ `(required)` 
   - _Angular CLI_ `(required)`
     - `npm install -g @angular/cli`
-  - _Platform as a Service_ `(PaaS - optional)`
+  - _Platform as a Service_ `(optional)`
     - Firebase
     - Kinvey
 ***
