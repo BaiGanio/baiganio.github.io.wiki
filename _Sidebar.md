@@ -7,6 +7,7 @@
   - _Angular CLI_ `(required)`
     - `npm install -g @angular/cli`
   - _Platform as a Service_ `(optional)`
+  _PaaS_
     - Firebase
     - Kinvey
 ***
