@@ -10,6 +10,6 @@
     - GitHub
     - GitHub Pages
   - _Platform as a Service - PaaS_ `(opt)`
-    - Firebase
+    - _[[Firebase|https://console.firebase.google.com/]]_
     - Kinvey
 ***
