@@ -25,4 +25,3 @@
 Reuse this command in `package.json`
 - `"build": "npm run config -- --environment=prod && ng build --prod --aot"`
 ---
-https://help.zenhub.com/support/solutions/articles/43000031151-when-to-use-checklists-issues-and-epics
