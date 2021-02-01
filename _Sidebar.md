@@ -14,6 +14,7 @@
     - Kinvey
 ***
 #### `Tutorials`
+- [beginners-guide-to-ngrx-and-angular](https://stackabuse.com/beginners-guide-to-ngrx-and-angular/)
 - [Don’t shoot yourself in the foot](https://medium.com/@2muchcoffee/angular-state-management-a-must-have-for-large-scale-angular-apps-8b98e5a761c7)
 - [State Management With NgRx](https://dzone.com/articles/angular-app-state-management-with-ngrx)
 - [Authentication with NgRx](https://mherman.org/blog/authentication-in-angular-with-ngrx/)
