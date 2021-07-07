@@ -25,6 +25,7 @@
 ---
 Commands:
 - `ng new my-app --prefix pr`
+
 Reuse this command in `package.json`
 - `"build": "npm run config -- --environment=prod && ng build --prod --aot"`
 ---
