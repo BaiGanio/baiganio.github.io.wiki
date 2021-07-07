@@ -23,6 +23,8 @@
 - [Environment variables for GitHub actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
 - [Versioning](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
 ---
+Commands:
+- `ng new my-app --prefix pr`
 Reuse this command in `package.json`
 - `"build": "npm run config -- --environment=prod && ng build --prod --aot"`
 ---
