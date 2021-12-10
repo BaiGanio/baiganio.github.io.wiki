@@ -4,3 +4,5 @@ Hello in the `Wiki` of the ` baiganio.github.io` repo
 
 ***
  https://www.telerik.com/blogs/building-an-online-store-using-ngrx-store-and-angular
+
+https://www.logisticinfotech.com/blog/easiest-demo-to-learn-ngrx-in-angular-6/
