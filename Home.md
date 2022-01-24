@@ -6,3 +6,12 @@ Hello in the `Wiki` of the ` baiganio.github.io` repo
  https://www.telerik.com/blogs/building-an-online-store-using-ngrx-store-and-angular
 
 https://www.logisticinfotech.com/blog/easiest-demo-to-learn-ngrx-in-angular-6/
+
+---
+Why use observable
+We usually retrieve the value of the parameter in the ngOninit life cycle hook, when the component initialised.
+
+When the user navigates to the component again, the Angular does not create the new component but reuses the existing instance. In such circumstances, the ngOnInit method of the component is not called again. Hence you need a way to get the value of the parameter.
+
+By subscribing to the observable paramMap property, you will retrieve the latest value of the parameter and update the component accordingly.
+---
