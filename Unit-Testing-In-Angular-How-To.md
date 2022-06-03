@@ -5,7 +5,7 @@ We encourage you to examine our [karma.config.js](https://github.com/BaiGanio/ba
 - use it as base template for your projects
 - adjust it to your own preferences
 ---
-Pay attention to these two lines from `scripts` sections in [packaje.json](https://github.com/BaiGanio/baiganio.github.io/blob/master/package.json)
+Pay attention to these two lines from `scripts` sections in [package.json](https://github.com/BaiGanio/baiganio.github.io/blob/master/package.json)
 - `"test:coverage": "ng test --code-coverage"`
 - `"test:headless":"ng test --watch=false --browsers=ChromeHeadless --code-coverage"` 
 
