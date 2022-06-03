@@ -17,7 +17,7 @@ We use them to run the tests and measure code coverage.
   <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/karma-and-jasmine-in-the-browser.PNG" width="100%" alt="">
 </a>
   
-  - find generated code coverage report 
+  - find generated code coverage report by navigate to `coverage` folder, then `chrome` folder & open `index.html` in the browser
 <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/find-code-coverage-report.PNG" title="">
   <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/find-code-coverage-report.PNG" width="40%" alt="">
 </a>
@@ -33,7 +33,6 @@ We use them to run the tests and measure code coverage.
 <a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/headless-code-coverage.png" title="">
   <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/headless-code-coverage.png" width="100%" alt="">
 </a>
-
 ---
 To speed up local testing, you can target a specific test file:
 - `ng test --include='**/my-service.service.spec.ts' --code-coverage`
