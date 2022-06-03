@@ -3,7 +3,8 @@ Hello in the `Wiki` of the ` baiganio.github.io` repo
    - `wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content.
 ***
 
-Examine our [Unit-Testing-In-Angular-How-To](https://github.com/BaiGanio/baiganio.github.io/wiki/Unit-Testing-In-Angular-How-To) wiki page to introduce yourself to the joy of testing ;)
+Examine our:
+- [Unit-Testing-In-Angular-How-To](https://github.com/BaiGanio/baiganio.github.io/wiki/Unit-Testing-In-Angular-How-To) wiki page to introduce yourself to the joy of testing ;)
 
 
 
