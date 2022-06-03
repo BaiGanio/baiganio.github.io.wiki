@@ -1,1 +1,1 @@
-Very simple for now
+Should explain how to adjust `karma.config.js` & write custom commands from `packaje.json`
