@@ -9,9 +9,31 @@ Pay attention to these two lines from `scripts` sections in [packaje.json](https
 - `"test:coverage": "ng test --code-coverage"`
 - `"test:headless":"ng test --watch=false --browsers=ChromeHeadless --code-coverage"` 
 
-We use them to running the tests and measure code coverage.
+We use them to run the tests and measure code coverage.
 - first line can be executed as the following command `npm run test:coverage` 
   - it opens the configured browser automatically
+
+<a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/karma-and-jasmine-in-the-browser.PNG" title="">
+  <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/karma-and-jasmine-in-the-browser.PNG" width="100%" alt="">
+</a>
+  
+  - find generated code coverage report 
+<a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/find-code-coverage-report.PNG" title="">
+  <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/find-code-coverage-report.PNG" width="40%" alt="">
+</a>
+
+  - examine generated code coverage report 
+<a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/code-coverage-report.png" title="">
+  <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/code-coverage-report.png" width="100%" alt="">
+</a>
+
+- second line gives you quick info in the terminal and can be executed as `npm run test:headless` command
+  - also generates code coverage report in `Chrome Headless` folder
+
+<a target="_blank" href="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/headless-code-coverage.png" title="">
+  <img src="https://raw.githubusercontent.com/BaiGanio/baiganio.github.io/master/.wiki/headless-code-coverage.png" width="100%" alt="">
+</a>
+
 ---
 To speed up local testing, you can target a specific test file:
 - `ng test --include='**/my-service.service.spec.ts' --code-coverage`
