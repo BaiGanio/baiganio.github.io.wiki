@@ -21,6 +21,7 @@
 - [MVC-services](www.carloscaballero.io/understanding-mvc-services-for-frontend-angular/)
 - [Deploy to GitHub actions](https://www.c-sharpcorner.com/article/deploy-an-angular-89-application-using-github-actions/)
 - [Environment variables for GitHub actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
+- [Testing Angular](https://testing-angular.com/)
 - [Versioning](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
 ---
 Commands:
