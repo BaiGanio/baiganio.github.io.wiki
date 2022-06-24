@@ -1,4 +1,6 @@
 
+![zoomit](https://user-images.githubusercontent.com/10547588/175527149-b9a16bc4-8648-48e9-aa89-5eea887d2d11.png)
+
 Working with unit tests could be boring, but not when you set up yourself the right way ;)
 
 We encourage you to examine our [karma.config.js](https://github.com/BaiGanio/baiganio.github.io/blob/master/karma.conf.js)
