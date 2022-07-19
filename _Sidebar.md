@@ -24,6 +24,8 @@
 - [Testing Angular](https://testing-angular.com/)
 - [Versioning](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
 - [how-to-secure-angular-environment-variables-for-use-in-github-actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
+- https://www.telerik.com/blogs/building-an-online-store-using-ngrx-store-and-angular
+- https://www.logisticinfotech.com/blog/easiest-demo-to-learn-ngrx-in-angular-6/
 ---
 Commands:
 - `ng new my-app --prefix pr`
