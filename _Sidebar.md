@@ -23,6 +23,7 @@
 - [Environment variables for GitHub actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
 - [Testing Angular](https://testing-angular.com/)
 - [Versioning](https://medium.com/@tolvaly.zs/how-to-version-number-angular-6-applications-4436c03a3bd3)
+- [how-to-secure-angular-environment-variables-for-use-in-github-actions](https://medium.com/better-programming/how-to-secure-angular-environment-variables-for-use-in-github-actions-39c07587d590)
 ---
 Commands:
 - `ng new my-app --prefix pr`
