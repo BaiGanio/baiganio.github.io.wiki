@@ -1,6 +1,6 @@
 # Hello to the `Wiki` of `baiganio.github.io` 
 
-   - `wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content.
+   - _`wiki` - a website or database developed jointly by a community of users, allowing each user to add and edit content._
 ***
 
 Examine our:
