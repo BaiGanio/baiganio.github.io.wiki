@@ -1,5 +1,4 @@
 
-# Unit Testing Setup in Angular
 (3min read)
 ##### Working with unit tests could be boring, but not when you set up yourself the right way ;)
 ##### We encourage you to examine our <a target="_blank" href="https://github.com/BaiGanio/baiganio.github.io/blob/master/karma.conf.js">karma.config.js</a>
