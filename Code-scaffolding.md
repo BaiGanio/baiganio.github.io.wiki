@@ -1,4 +1,3 @@
-## _Code scaffolding_
 - [x] To generate a new component run:
 - `ng generate component component-name` or `ng g c component-name` for short 
 - [x] Generate component without `spec.ts` file:
