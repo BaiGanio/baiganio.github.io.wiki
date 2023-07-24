@@ -1,6 +1,10 @@
-[[_TOC_]]
+- [Introduction](#introduction)
+- [The System](#the-system)
+- [The Application](#the-application)
+- [The Dockerfile](#the-dockerfile)
+- [The Container](#the-container)
+- [Troubleshooting](#troubleshooting)
 
----
 ### Introduction
 This demo aims to show you how quickly you can create and containerized .NET console application.  
 - Suitable for rapid development
